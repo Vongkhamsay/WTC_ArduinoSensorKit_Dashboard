@@ -1,0 +1,5 @@
+; Copy to platformio.local.ini and enter your Wi-Fi details.
+[common]
+build_flags =
+    -D WIFI_SSID=\"YOUR_WIFI_SSID\"
+    -D WIFI_PASSWORD=\"YOUR_WIFI_PASSWORD\"
